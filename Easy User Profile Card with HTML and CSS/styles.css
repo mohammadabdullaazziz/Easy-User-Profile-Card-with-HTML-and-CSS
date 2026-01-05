@@ -1,0 +1,169 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap");
+
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  font-family: "Poppins", sans-serif;
+}
+
+:root {
+  --primary-color: #31b6bf;
+  --secondary-color: #e7e7f1;
+  --text-dark: #333333;
+  --text-light: #767268;
+  --extra-light: #f3f4f6;
+}
+
+section{
+  max-width: 1280px;
+  margin: 20px auto;
+}
+
+
+/* card section code start  */
+.card-container{
+  text-align: center;
+}
+
+.card-item{
+  background-color: var(--extra-light);
+  max-width: 350px;
+  width: 100%;
+  padding: 30px 20px 20px;
+  border-radius: 5px;
+  box-shadow: 10px 10px 50px #9ca3af;
+  position: relative;
+}
+
+.card-item .more{
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  font-size: 25px;
+  color: var(--text-light);
+}
+
+.card-item .card-image{
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background-color: var(--primary-color);
+  padding: 3px;
+  display: inline-block;
+  margin-top: 20px;
+}
+
+.card-item .card-image img{
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  border: 2px solid var(--secondary-color); 
+}
+
+.card-item .name{
+  font-size: 25px;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.card-item .designation{
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--text-light);
+}
+
+.card-item .card-details{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+}
+
+.card-item .card-details p{
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-light);
+}
+
+.card-item .card-details h4{
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.card-item .about{
+  text-align: justify;
+}
+
+.card-item .social-icon{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 0;
+  gap: 20px;
+}
+
+.social-icon .icon{
+  width: 30px;
+  height: 30px;
+  text-decoration: none;
+  display: grid;
+  place-content: center;
+  border-radius: 50%;
+  transition: 0.5s;
+  cursor: pointer;
+  color: white;
+}
+
+.facebook{
+  background-color: #1877F2;
+}
+
+.facebook:hover{
+  box-shadow: 0 2px 5px #1877F2;
+}
+
+.instagram{
+  background-color: #C13584;
+}
+
+.instagram:hover{
+  box-shadow: 0  2px 5px #C13584;
+}
+
+.twitter{
+  background-color: #40b1f7;
+}
+
+.twitter:hover{
+  box-shadow: 0 2px 5px #40b1f7;
+}
+
+.behance{
+  background-color: #1669fd;
+}
+
+.behance:hover{
+  box-shadow: 0 2px 5px #1669fd;
+}
+
+.view{
+  text-decoration: none;
+  color: var(--text-light);
+  font-size: 14px;
+  padding: 5px 25px;
+  border-radius: 30px;
+  border: 1px solid var(--text-light);
+  transition: 0.5s;
+  cursor: pointer;
+}
+
+.view:hover{
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+  border-color: var(--primary-color);
+  box-shadow: 0 2px 10px #9ca3af;
+}
+/* card section code end  */
